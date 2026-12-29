@@ -85,7 +85,7 @@ function createModal() {
 
 const HINT_MESSAGES = { //一部のみ合っているとき
   needMore: '「問題番号」か「答え」が未入力です', //片方しか無い時
-  partial: '残念！もう一回チャレンジしてみてね！'  //どっちもあるけど間違えているとき
+  partial: '残念！'  //どっちもあるけど間違えているとき
 };
 
 function renderSearchResults(body, results, hint) {
