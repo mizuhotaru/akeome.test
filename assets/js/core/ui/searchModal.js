@@ -83,9 +83,9 @@ function createModal() {
   return { root, overlay, body, close };
 }
 
-const HINT_MESSAGES = {
-  needMore: ' ',
-  partial: ' '
+const HINT_MESSAGES = { //一部のみ合っているとき
+  needMore: 'ヒント1',
+  partial: 'ヒント2'
 };
 
 function renderSearchResults(body, results, hint) {
