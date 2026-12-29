@@ -85,21 +85,22 @@ function createModal() {
 
 const HINT_MESSAGES = { //一部のみ合っているとき
   needMore: '「問題番号」か「答え」が未入力です', //片方しか無い時
-  partial: '残念！'  //どっちもあるけど間違えているとき
+  partial: '残念！もう一回チャレンジしてみてね！'  //どっちもあるけど間違えているとき
 };
 
 function renderSearchResults(body, results, hint) {
   body.innerHTML = '';
 
-  // ▼ ヒント（needMore や partial）がある場合は、ヒントだけを表示して終了する
+  // 1. 先にヒント（needMore や partial）を表示する
   if (hint && HINT_MESSAGES[hint]) {
     const hintEl = document.createElement('p');
     hintEl.className = 'search-hint';
     hintEl.textContent = HINT_MESSAGES[hint];
     body.appendChild(hintEl);
-    return; // ここで処理を止めるので「もう一回チャレンジ〜」は出ない
+    // ← ここにあった「return;」を削除しました！
   }
 
+  // 2. その下に不正解メッセージを表示する
   const ul = document.createElement('ul');
   ul.className = 'search-result-list';
 
