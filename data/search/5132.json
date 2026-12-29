@@ -1,8 +1,4 @@
 {
-  "results": [
-    {
-      "title": "第2問",
-      "path": "contents/question-2.html"
-    }
-  ]
+  "results": [],
+  "hint": "needMore"
 }

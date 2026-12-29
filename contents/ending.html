@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>おめでとう！</title>
+  <link rel="stylesheet" href="../assets/css/search-modal.css">
+  <link rel="stylesheet" href="../assets/css/page-counter.css">
+  <link rel="stylesheet" href="../assets/css/search-bar.css">
+  <link rel="stylesheet" href="../assets/css/default.css">
+
+  <style>
+    /* 入力枠のサイズ調整 */
+    #searchInput {
+      width: 100%;             /* 可能な限り横幅を広げる */
+      max-width: 400px;        /* ただし最大400pxまで（全画面でも大きくなりすぎないように） */
+      padding: 12px 16px;      /* 枠内の上下左右の余白を大きくして、高さを出す */
+      font-size: 16px;         /* 文字サイズを大きくする */
+    }
+    
+    /* 解答ボタンのサイズ調整 */
+    #searchBtn {
+      padding: 0px 24px;      /* ボタンの上下左右の余白を大きくする */
+      font-size: 16px;         /* ボタンの文字サイズを大きくする */
+      font-weight: bold;       /* ボタンの文字を太くする（任意） */
+    }
+  </style>
+<meta name="generator" content="simple-item-master-three">
+</head>
+<body>
+
+  <div class="site-container">
+    <main class="content">
+      <article class="article" style="text-align: center;">
+        <header class="article-header">
+          <h1 class="article-title">全問正解！</h1>
+        </header>
+        <div class="article-body">
+          <p>全問正解おめでとう！！<br>新年早々、数々の難問をよく解きました！！<br>これであなたも2027年マスターだ！！</p>
+          <p>よかったら、感想をXでポストしてね！！</p>
+
+          <div class="top-nav__search" style="margin-top: 20px; justify-content: center;">
+            <label class="visually-hidden" for="searchInput">答えの入力</label>
+            <input id="searchInput" placeholder="おまけQ 「作者X ID」を入力してね">
+            <button id="searchBtn" type="button">解答する</button>
+          </div>
+
+          <section style="margin-top: 20px;">
+            <a href="../index.html" style="
+              display: inline-block;
+              padding: 5px 20px;
+              background-color: #50cfbe; /* ボタンの背景色（濃い青グレー） */
+              color: #ffffff;            /* 文字の色（白） */
+              text-decoration: none;     /* リンク特有の下線を消す */
+              border-radius: 10px;        /* 角を少し丸くする */
+              font-weight: bold;         /* 文字を太くする */
+              font-size: 16px;           /* 文字の大きさ */
+              transition: opacity 0.2s;  /* カーソルを合わせたときのアニメーション */
+            " onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+              TOPページへ戻る
+            </a>
+          </section>
+
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2026 七紙 （作者X ID: nanashi_create）<a href="https://x.com/nanashi_create" target="_blank" rel="noopener">X.com</a></p>
+      <p>このWebサイトの内容はすべてフィクションであり、実在の人物・団体とは一切関係がありません。</p>  
+    
+      <p class="yacho-powered-by" style="margin-top:8px;font-size:11px;opacity:.55;">Powered by <a href="https://sim3.net/yacho/" target="_blank" rel="noopener">YACHO(SIM3)</a></p>
+    </footer>
+  </div>
+
+<script>window.YACHO_BASE = "../"; window.YACHO_PROVIDER_MODE = "json";</script>
+<script type="module" src="../assets/js/core/index.js"></script>
+</body>
+</html>
